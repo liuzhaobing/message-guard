@@ -1,0 +1,11 @@
+.gradle/
+.conda-java/
+.downloads/
+.local-tools/
+.signing/
+build/
+app/build/
+dist/
+local.properties
+*.iml
+.DS_Store
